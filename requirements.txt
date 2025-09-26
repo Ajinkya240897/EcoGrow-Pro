@@ -1,0 +1,12 @@
+
+streamlit
+pandas
+yfinance
+requests
+numpy
+scikit-learn
+lightgbm
+optuna
+joblib
+catboost
+shap
